@@ -37,3 +37,7 @@ out/
 ### VS Code ###
 .vscode/
 memory/
+
+### Local artifacts ###
+tmp/
+output/
